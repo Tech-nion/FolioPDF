@@ -1,0 +1,74 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+/* Clean paper presentation for docx-preview rendered sections */
+.docx-preview-stage .docx-sheet-wrapper {
+  background: transparent !important;
+  padding: 0 !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.docx-preview-stage section.docx-sheet {
+  background-color: #ffffff !important;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08), 0 8px 24px rgba(15, 23, 42, 0.05) !important;
+  border: 1px solid #e2e8f0;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  color: #111827;
+}
+
+/* Isolated offscreen capture stage guarantees clean hex/rgb output */
+.docx-capture-stage .docx-sheet-wrapper {
+  background: #ffffff !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.docx-capture-stage section.docx-sheet {
+  background-color: #ffffff !important;
+  box-shadow: none !important;
+  border: none !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  color: #111827;
+}
+
+/* Ensure tables and images inside docx render crisply within page bounds */
+.docx-sheet table {
+  border-collapse: collapse;
+  max-width: 100% !important;
+}
+
+.docx-sheet img,
+.docx-sheet svg,
+.docx-sheet canvas {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
+.docx-sheet p,
+.docx-sheet span,
+.docx-sheet td,
+.docx-sheet th {
+  overflow-wrap: break-word;
+}
