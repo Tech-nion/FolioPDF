@@ -3,28 +3,90 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FolioPDF — Word to PDF Converter</title>
+    <title>FolioPDF — Free Word to PDF Converter Online (Fast & Private)</title>
     <meta
       name="description"
-      content="Convert Word (.docx) documents to print-ready PDF directly in your browser. Preserves tables, typography, images, and layout with complete privacy."
+      content="Convert Word (.docx) documents to print-ready PDF directly in your browser for free. Preserves tables, typography, images, and layout with 100% privacy and no file uploads."
     />
-    <meta property="og:title" content="FolioPDF — Word to PDF Converter" />
+    <meta
+      name="keywords"
+      content="word to pdf, docx to pdf converter, free word to pdf online, convert word to pdf without losing formatting, private pdf converter"
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://pages.dev" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:title" content="FolioPDF — Free Word to PDF Converter Online" />
     <meta
       property="og:description"
       content="Convert Word (.docx) documents to print-ready PDF directly in your browser. Preserves tables, typography, images, and layout with complete privacy."
     />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pages.dev" />
     <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
+
+    <!-- Google Rich Results Schema (WebApplication + FAQ) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebApplication",
+            "name": "FolioPDF",
+            "url": "https://pages.dev",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "All",
+            "browserRequirements": "Requires JavaScript. Works on Chrome, Safari, Edge, and Firefox.",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "description": "Free browser-based Word (.docx) to PDF converter that preserves layout, tables, and fonts with zero server uploads."
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is FolioPDF completely free to use?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, FolioPDF is 100% free with no hidden fees, watermarks, or daily conversion limits."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Are my Word documents uploaded to a server?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. FolioPDF converts your .docx files locally inside your web browser. Your files never leave your device."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will my formatting, tables, and images stay intact?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. FolioPDF preserves your original typography, tables, margins, and embedded images when generating print-ready PDFs."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="bg-slate-50 text-slate-900 antialiased selection:bg-blue-100 selection:text-blue-900">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
-
